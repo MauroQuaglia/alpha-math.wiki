@@ -15,4 +15,5 @@ Example
 * magnitude(0.05) = -1
 * magnitude(0.1) = -1
 * magnitude(0.1) = -1
+* magnitude(0) = -&infin;
 
