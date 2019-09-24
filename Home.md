@@ -1,3 +1,3 @@
-Welcome to mathematicus!
+Welcome to **alpha-math**!
 
-With Mathematicus you can resolve some problems related to the numbers.
+With alpha-math you can resolve some problems related to the numbers with only native Ruby methods.
