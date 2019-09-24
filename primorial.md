@@ -1,4 +1,4 @@
-The primorial is the product of the first prime number.
+The primorial is the product of the first n prime number.
 
 Example
 * primorial(1) = 2  (2) 
